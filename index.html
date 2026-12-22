@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2a0818">
+<meta name="description" content="A little birthday adventure, made with love for Azka Bint e Afzal.">
+<title>For Azka — With Love</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="ambient" id="ambient" aria-hidden="true"></div>
+<header class="topbar">
+  <button class="brand" id="home" aria-label="Return to welcome"><span class="monogram">A<span>♥</span></span><span>For Azka<small>WITH LOVE</small></span></button>
+  <div class="progress" id="progress" role="progressbar" aria-label="Journey progress" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1"><div class="progress-label">Your little journey <span id="stageCount">1 / 8</span></div><div id="progressDots" class="progress-dots"></div></div>
+  <button class="sound" id="sound" aria-label="Play romantic music" aria-pressed="false"><span class="soundbars"><i></i><i></i><i></i><i></i></span><span id="soundLabel">Music off</span></button>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer><span>Made for you, with all my heart.</span><span class="footer-heart">♡</span></footer>
+<audio id="music" preload="auto" loop src="assets/for-azka.mp3"></audio>
+<div id="burst" aria-hidden="true"></div>
+<script src="personal.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
